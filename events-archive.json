@@ -786,6 +786,28 @@
     "checked": "2026-11-25T00:09:03.340Z",
     "from": 38.05
    }
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Sioux City Musketeers",
+   "date": "2026-11-27",
+   "time": "17:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Plack Blague, Melo Vi8e5, Vempire",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.ticketweb.com/event/plack-blague-melo-vi8e5-vempire-bourbon-theatre-tickets/14339224",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:23.995Z",
+    "from": 17.45
+   }
   }
  ]
 }
