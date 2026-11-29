@@ -808,6 +808,27 @@
     "checked": "2026-11-26T16:07:23.995Z",
     "from": 17.45
    }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/14339524",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:43.450Z",
+    "from": 8.21
+   }
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "Reaper - Ages 18+",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://theroyalgrove.com/"
   }
  ]
 }
