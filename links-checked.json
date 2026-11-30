@@ -5,7 +5,8 @@
   "https://lincolnstars.com/": "2026-11-29",
   "https://theroyalgrove.com/": "2026-11-29",
   "https://www.bourbontheatre.com/calendar/": "2026-11-29",
-  "https://www.pinnaclebankarena.com/": "2026-11-27",
+  "https://www.pinnaclebankarena.com/": "2026-11-30",
+  "https://www.pinnaclebankarena.com/events": "2026-11-30",
   "https://www.theroyalgrove.com/": "2026-11-28"
  },
  "guard": {
@@ -14,6 +15,7 @@
   "https://huskers.com/sports/volleyball/schedule": "2026-11-27",
   "https://lincolnstars.com/": "2026-11-27",
   "https://www.bourbontheatre.com/calendar/": "2026-11-27",
+  "https://www.pinnaclebankarena.com/events": "2026-11-30",
   "https://www.theroyalgrove.com/": "2026-11-27"
  }
 }
