@@ -837,6 +837,33 @@
    "time": "",
    "url": "https://www.pinnaclebankarena.com/events",
    "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "GWAR: Gor Gor Must Die",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/gwar-gor-gor-must-die-bourbon-theatre-tickets/14879073",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-01T23:54:15.692Z",
+    "from": 38.57
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. Ohio State Buckeyes Mens Basketball",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
   }
  ]
 }
