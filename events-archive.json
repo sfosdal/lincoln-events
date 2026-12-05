@@ -872,6 +872,46 @@
    "time": "16:30:00",
    "url": "https://huskers.com/sports/volleyball/schedule",
    "type": "sports"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "2026 NCAA Division 1 Women's Volleyball Tournament: Second Round",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Bingo Loco: Christmas Special",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/bingo-loco-christmas-special-bourbon-theatre-tickets/14344404",
+   "type": "concert"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Fargo Force",
+   "date": "2026-12-04",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Dynasty Combat Sports: Seasons Beatings 2026",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/dynasty-combat-sports-seasons-beatings-2026-lincoln-nebraska-12-04-2026/event/0600654D03418194",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-12-04",
+   "time": "21:30:00",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/15083723",
+   "type": "concert"
   }
  ]
 }
