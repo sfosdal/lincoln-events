@@ -956,6 +956,14 @@
    "time": "19:00:00",
    "url": "https://travel.ticketmaster.com/en-US/package-forward/92442890?_uid=ac74da7d-8f54-4d50-8b7e-dbdb135f1d70&utm_source=TPR&utm_medium=TMADP_AmyGrant1205",
    "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Womens Basketball vs. University of North Dakota Womens Basketball",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports"
   }
  ]
 }
