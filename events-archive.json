@@ -964,6 +964,20 @@
    "time": "19:00:00",
    "url": "https://www.pinnaclebankarena.com/events",
    "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silent Civilian \"Rebirth of the Temple\" 20th Anniversary",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/silent-civilian-rebirth-of-the-bourbon-theatre-tickets/14359654",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-08T20:46:17.920Z",
+    "from": 27.24
+   }
   }
  ]
 }
