@@ -978,6 +978,28 @@
     "checked": "2026-12-08T20:46:17.920Z",
     "from": 27.24
    }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "NCAA Womens Volleyball - Lincoln Regional: 3rd Round",
+   "date": "2026-12-11",
+   "time": "17:30:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Improv Comedy w/ The Disassociates ft. Fake Beef",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://www.ticketweb.com/event/improv-comedy-w-the-disassociates-bourbon-theatre-tickets/14262894",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:17.917Z",
+    "from": 22.09
+   }
   }
  ]
 }
