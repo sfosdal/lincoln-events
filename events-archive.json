@@ -1000,6 +1000,46 @@
     "checked": "2026-12-10T00:09:17.917Z",
     "from": 22.09
    }
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "Handcuffs & Honkytonks Tour - Ages 18+",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://theroyalgrove.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Sioux Falls Stampede",
+   "date": "2026-12-12",
+   "time": "18:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/15104823",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "El Desmadre Party",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/el-desmadre-party-bourbon-theatre-tickets/14372394",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-09T18:45:16.840Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T00:21:44.008Z",
+    "from": 27.24
+   }
   }
  ]
 }
