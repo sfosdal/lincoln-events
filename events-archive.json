@@ -1064,6 +1064,41 @@
    "time": "19:30:00",
    "url": "https://www.liedcenter.org/",
    "type": "arts"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Downtown Lincoln Business Benefit",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://www.ticketweb.com/event/downtown-lincoln-business-benefit-bourbon-theatre-tickets/14440174",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:15.854Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. Mount St. Mary's Mountaineers Mens Basketball",
+   "date": "2026-12-17",
+   "time": "18:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
   }
  ]
 }
