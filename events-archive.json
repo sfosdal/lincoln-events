@@ -1099,6 +1099,36 @@
    "time": "19:30:00",
    "url": "https://www.liedcenter.org/",
    "type": "arts"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Des Moines Buccaneers",
+   "date": "2026-12-18",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Santa Rave",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/santa-rave-bourbon-theatre-tickets/14375854",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:17.711Z",
+    "from": 23.12
+   }
   }
  ]
 }
