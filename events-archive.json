@@ -1129,6 +1129,52 @@
     "checked": "2026-12-15T06:42:17.711Z",
     "from": 23.12
    }
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Power and Progress Winter Party",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://www.ticketweb.com/event/power-and-progress-winter-party-bourbon-theatre-tickets/14391494",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:09:51.461Z",
+    "from": 27.24
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Wrestling vs. Campbell Fighting Camels Wrestling",
+   "date": "2026-12-19",
+   "time": "18:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Des Moines Buccaneers",
+   "date": "2026-12-19",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
   }
  ]
 }
